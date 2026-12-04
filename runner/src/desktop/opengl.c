@@ -161,6 +161,8 @@ static void DrawBezelLayer(const SnesDisplayViewport *vp) {
     glBindTexture(GL_TEXTURE_2D, g_bezel_tex[1]);
     glDrawArrays(GL_TRIANGLE_STRIP, 0, 4);
   }
+  glViewport(0, 0, vp->width, vp->height);
+}
 
 void snesrecomp_opengl_capture_frame(uint32_t frame) {
   g_capture_frame = frame;
